@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3D Printable Jewelry Shop</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f9f4fb;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+  header {
+    background: #ffd9ec;
+    padding: 20px;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #a3477a;
+  }
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 30px;
+    max-width: 1000px;
+    margin: auto;
+  }
+  .item {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  .item img {
+    width: 100%;
+    border-radius: 10px;
+  }
+  .price {
+    margin-top: 10px;
+    font-size: 1.2rem;
+    color: #a3477a;
+    font-weight: bold;
+  }
+  .name {
+    font-size: 1rem;
+    margin-top: 8px;
+    color: #333;
+  }
+</style>
+</head>
+<body>
+
+<header>3D Printable Jewelry Shop</header>
+
+<h2 style="color:#a3477a; margin-top:20px;">Earrings</h2>
+<div class="gallery">
+  <div class="item">
+    <img src="https://placekitten.com/200/200" alt="Green Leaves Earrings">
+    <div class="name">Green Leaves</div>
+    <div class="price">$7</div>
+  </div>
+  <div class="item">
+    <img src="https://placekitten.com/201/200" alt="Softball Heart Earrings">
+    <div class="name">Softball in a Heart</div>
+    <div class="price">$8</div>
+  </div>
+  <div class="item">
+    <img src="https://placekitten.com/202/200" alt="Volleyball Earrings">
+    <div class="name">Volleyball</div>
+    <div class="price">$6</div>
+  </div>
+  <div class="item">
+    <img src="https://placekitten.com/203/200" alt="Light Purple Flower Earrings">
+    <div class="name">Light Purple Flower</div>
+    <div class="price">$7</div>
+  </div>
+  <div class="item">
+    <img src="https://placekitten.com/204/200" alt="Blue Snowflake Earrings">
+    <div class="name">Blue Snowflakes</div>
+    <div class="price">$9</div>
+  </div>
+</div>
+
+<h2 style="color:#a3477a; margin-top:40px;">Bracelets</h2>
+<div class="gallery">
+  <div class="item">
+    <img src="https://placekitten.com/205/200" alt="Beaded Bracelet">
+    <div class="name">Beaded Bracelet</div>
+    <div class="price">$7</div>
+  </div>
+  <div class="item">
+    <img src="https://placekitten.com/206/200" alt="Charm Bracelet">
+    <div class="name">Charm Bracelet</div>
+    <div class="price">$9</div>
+  </div>
+  <div class="item">
+    <img src="https://placekitten.com/207/200" alt="Chain Bracelet">
+    <div class="name">Chain Bracelet</div>
+    <div class="price">$8</div>
+  </div>
+</div>
+
+<h2 style="color:#a3477a; margin-top:40px;">Necklaces</h2>
+<div class="gallery">
+  <div class="item">
+    <img src="https://placekitten.com/208/200" alt="Crystal Pendant Necklace">
+    <div class="name">Crystal Pendant</div>
+    <div class="price">$10</div>
+  </div>
+  <div class="item">
+    <img src="https://placekitten.com/209/200" alt="Moon Star Necklace">
+    <div class="name">Moon & Star</div>
+    <div class="price">$8</div>
+  </div>
+  <div class="item">
+    <img src="https://placekitten.com/210/200" alt="Rose Quartz Necklace">
+    <div class="name">Rose Quartz</div>
+    <div class="price">$9</div>
+  </div>
+</div>
+
+</body>
+</html>
